@@ -6,10 +6,10 @@ export const wedding = {
   groom: 'Đức Huy',
   bride: 'Bùi Yến',
   // Thời gian chính thức (tiệc mời khách). Giữ định dạng ISO và múi giờ Việt Nam (+07:00).
-  dateISO: '2026-12-27T17:00:00+07:00',
+  dateISO: '2026-12-27T15:30:00+07:00',
   // Ngày mời tiệc cưới:
   partyDateLabel: 'Chủ Nhật · 27 tháng 12, 2026',
-  partyHourLabel: '17:00',
+  partyHourLabel: '15:30',
   // Ngày lễ thành hôn & đón dâu:
   ceremonyDateLabel: 'Thứ Hai · 28 tháng 12, 2026',
   ceremonyHourLabel: '11:00',
@@ -17,7 +17,7 @@ export const wedding = {
   calendarDateISO: '2026-12-28T11:00:00+07:00',
   // Nhãn hiển thị chung:
   dateLabel: 'Chủ Nhật · 27 tháng 12, 2026',
-  hourLabel: '17:00',
+  hourLabel: '15:30',
   // Địa điểm tổ chức: Tư gia nhà trai & Tư gia nhà gái
   groomHouse: {
     title: 'Tư gia nhà trai',
@@ -68,13 +68,10 @@ export const wedding = {
     '/photos/khoanhkhacmoiver2/kk2.jpg',
     '/photos/khoanhkhacmoiver2/kk3.jpg',
     '/photos/khoanhkhacmoiver2/kk4.jpg',
-    '/photos/khoanhkhacmoiver2/kk5.jpg',
     '/photos/khoanhkhacmoiver2/kk6.jpg',
     '/photos/khoanhkhacmoiver2/kk7.jpg',
     '/photos/khoanhkhacmoiver2/kk8.jpg',
-    '/photos/khoanhkhacmoiver2/kk9.jpg',
     '/photos/khoanhkhacmoiver2/kk10.jpg',
-    '/photos/khoanhkhacmoiver2/kk11.jpg',
     '/photos/khoanhkhacmoiver2/kk12.jpg',
     '/photos/khoanhkhacmoiver2/kk13.jpg',
     '/photos/khoanhkhacmoiver2/kk14.jpg',

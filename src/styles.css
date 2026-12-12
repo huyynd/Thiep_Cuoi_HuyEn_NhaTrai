@@ -2822,9 +2822,9 @@ h2 {
 
 .gift-qr-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 18px;
-  width: min(680px, 100%);
+  width: min(331px, 100%);
   margin: 14px auto 0;
   animation: giftQrReveal .38s ease-out both;
 }
@@ -6530,7 +6530,7 @@ h2,
   }
 
   .invitation-sheet .venues-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 20px;
   }
 

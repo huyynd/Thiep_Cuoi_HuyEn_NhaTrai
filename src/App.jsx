@@ -640,13 +640,6 @@ function WeddingEvents() {
           time={wedding.partyHourLabel}
           note="Trân trọng kính mời quý khách đến dự tiệc và chung vui cùng hai gia đình"
         />
-        <div className="invitation-event-divider" aria-hidden="true" />
-        <InvitationEvent
-          title="LỄ THÀNH HÔN & ĐÓN DÂU"
-          dateISO={wedding.calendarDateISO || wedding.dateISO}
-          time={wedding.ceremonyHourLabel}
-          note="Nghi lễ thành hôn và đón dâu của hai gia đình"
-        />
       </div>
 
     </div>
@@ -659,10 +652,8 @@ function WeddingVenues() {
     <div className="event-card event-card-venues">
       <div className="event-label">LOCATION</div>
       <h3 className="venues-title">Địa điểm tổ chức</h3>
-      {/* <p className="venues-guide">Quý khách vui lòng chọn địa điểm nhà trai hoặc nhà gái phù hợp để xem chỉ đường.</p> */}
       <div className="venues-grid">
         <VenueMap house={wedding.groomHouse} label="Nhà trai" />
-        <VenueMap house={wedding.brideHouse} label="Nhà gái" />
       </div>
     </div>
   </section>;
@@ -672,7 +663,6 @@ function WeddingGift() {
   const [isOpen, setIsOpen] = useState(false);
   const qrCodes = [
     { label: 'Chú rể Đức Huy', src: '/photos/maqr/maqrnhatrai.jpg', download: 'ma-qr-chu-re-duc-huy.jpg' },
-    { label: 'Cô dâu Bùi Yến', src: '/photos/maqr/maqrnhagai.jpg', download: 'ma-qr-co-dau-bui-yen.jpg' },
   ];
 
   return <section className="wedding-gift section-block" aria-labelledby="wedding-gift-title">
@@ -1338,18 +1328,7 @@ export default function App() {
 
       <MomentsCarousel />
 
-      <Guestbook guest={guest || null} />
-
       <WeddingVenues />
-
-      <WeddingGift />
-
-      <section className="closing section-block">
-        <img className="closing-floral" src="/photos/floral-tulip-lily-corner.png" alt="" aria-hidden="true" />
-        <div className="closing-heart"><Heart size={28} strokeWidth={1.2} /></div>
-        <p>Chúng mình rất mong được gặp bạn trong ngày vui.</p>
-        <h2>Hẹn gặp bạn nhé!</h2>
-      </section>
 
       <section className="thanks-photo" aria-label="Lời cảm ơn">
         <img src={galleryImagePath(wedding.thanksPhoto, 'preview')} alt={`Khoảnh khắc của ${wedding.groom} và ${wedding.bride}`} loading="lazy" decoding="async" />
